@@ -34,3 +34,12 @@ document.addEventListener("DOMContentLoaded", () => {
     }, 800);
   }
 });
+function closeWelcome() {
+  const notification = document.getElementById(
+    "welcomeNotification"
+  );
+
+  if (notification) {
+    notification.style.display = "none";
+  }
+}

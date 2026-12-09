@@ -1218,3 +1218,51 @@ img {
   color: #d95ca8;
   margin-right: 12px;
 }
+.welcome-notification {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 90%;
+  max-width: 380px;
+  padding: 30px;
+  background: #ffffff;
+  border: 1px solid #eee3ff;
+  border-radius: 22px;
+  box-shadow: 0 15px 50px rgba(50, 30, 80, 0.2);
+  text-align: center;
+  z-index: 9999;
+}
+
+.notification-icon {
+  font-size: 35px;
+  color: #a45bd5;
+}
+
+.welcome-notification h2 {
+  color: #302442;
+}
+
+.welcome-notification p {
+  color: #777187;
+  line-height: 1.6;
+}
+
+.welcome-notification button:not(.notification-close) {
+  background: linear-gradient(90deg, #8054d9, #e35da8);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.notification-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  border: none;
+  background: none;
+  font-size: 25px;
+  cursor: pointer;
+}
