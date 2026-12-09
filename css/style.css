@@ -1305,3 +1305,54 @@ img {
     left: 15px;
   }
 }
+
+/* MY FAVOURITE SONG */
+
+.music-section {
+  margin-top: 65px;
+  margin-bottom: 40px;
+}
+
+.music-card {
+  background: linear-gradient(135deg, #f5efff, #fff0f7);
+  border: 1px solid #eadfff;
+  border-radius: 22px;
+  padding: 25px;
+  margin-top: 25px;
+  max-width: 750px;
+  box-shadow: 0 10px 30px rgba(120, 80, 160, 0.08);
+}
+
+.music-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.music-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eadcff;
+  color: #9256d0;
+  border-radius: 15px;
+  font-size: 27px;
+}
+
+.music-info h3 {
+  margin: 0;
+  color: #302442;
+}
+
+.music-info p {
+  margin: 5px 0;
+  color: #82758f;
+}
+
+.music-card audio {
+  width: 100%;
+  display: block;
+}
