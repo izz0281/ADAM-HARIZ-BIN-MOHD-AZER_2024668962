@@ -11,20 +11,6 @@
 </head>
 
 <body>
-  <div id="welcomeNotification" class="welcome-notification">
-  <button class="notification-close" onclick="closeWelcome()">
-    &times;
-  </button>
-
-  <span class="notification-icon">✦</span>
-  <h2>Welcome to MYSPACE!</h2>
-  <p>Hello there! Thank you for visiting
-    Adam's personal website.
-  </p>
-  <p>Enjoy exploring my journey and memories! ♡</p>
-
-  <button onclick="closeWelcome()">Let's Explore</button>
-</div>
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <a class="brand" href="index.html"><span class="brand-mark">✦</span> MY<span>SPACE</span></a>
@@ -106,6 +92,25 @@
   </main>
 
   <footer class="footer">
+      <footer class="footer">
+    <p>© <span id="year"></span> ADAM HARIZ BIN MOHD AZER. All rights reserved.</p>
+    <a href="sitemap.html">Site map</a>
+  </footer>
+
+  <!-- Welcome Notification -->
+  <div id="welcomeNotification" class="welcome-notification">
+    <button class="notification-close" onclick="closeWelcome()">×</button>
+
+    <div class="notification-icon">✦</div>
+    <p class="eyebrow">A LITTLE HELLO</p>
+    <h3>Welcome to MYSPACE!</h3>
+    <p>Hi there! Thanks for visiting Adam's personal space.</p>
+    <button class="notification-action" onclick="closeWelcome()">
+      Start Exploring →
+    </button>
+  </div>
+
+</body>
     <p>© <span id="year"></span> ADAM HARIZ BIN MOHD AZER. Created with care for IMD318.</p><a href="sitemap.html">Site
       map</a>
   </footer>

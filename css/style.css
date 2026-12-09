@@ -1218,51 +1218,90 @@ img {
   color: #d95ca8;
   margin-right: 12px;
 }
+/* WELCOME FLOATING NOTIFICATION */
+
 .welcome-notification {
   position: fixed;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 90%;
-  max-width: 380px;
-  padding: 30px;
-  background: #ffffff;
-  border: 1px solid #eee3ff;
+  bottom: 25px;
+  right: 25px;
+  width: 310px;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.97);
+  border: 1px solid #eadfff;
   border-radius: 22px;
-  box-shadow: 0 15px 50px rgba(50, 30, 80, 0.2);
-  text-align: center;
+  box-shadow: 0 12px 40px rgba(91, 65, 130, 0.18);
   z-index: 9999;
+  animation: welcomeSlide 0.6s ease;
 }
 
 .notification-icon {
-  font-size: 35px;
-  color: #a45bd5;
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3eaff;
+  color: #9257d5;
+  border-radius: 14px;
+  font-size: 23px;
+  margin-bottom: 15px;
 }
 
-.welcome-notification h2 {
-  color: #302442;
+.welcome-notification h3 {
+  color: #29213b;
+  margin: 8px 0;
+  font-size: 21px;
 }
 
-.welcome-notification p {
+.welcome-notification p:not(.eyebrow) {
   color: #777187;
   line-height: 1.6;
-}
-
-.welcome-notification button:not(.notification-close) {
-  background: linear-gradient(90deg, #8054d9, #e35da8);
-  color: white;
-  border: none;
-  padding: 12px 25px;
-  border-radius: 25px;
-  cursor: pointer;
+  font-size: 14px;
 }
 
 .notification-close {
   position: absolute;
-  top: 10px;
+  top: 12px;
   right: 15px;
+  background: transparent;
   border: none;
-  background: none;
-  font-size: 25px;
+  font-size: 23px;
+  color: #8b7d9d;
   cursor: pointer;
+}
+
+.notification-action {
+  margin-top: 12px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #8256dc, #e267ac);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.notification-action:hover {
+  opacity: 0.85;
+}
+
+@keyframes welcomeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome-notification {
+    right: 15px;
+    bottom: 15px;
+    width: auto;
+    left: 15px;
+  }
 }

@@ -35,9 +35,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 function closeWelcome() {
-  const notification = document.getElementById(
-    "welcomeNotification"
-  );
+  const notification = document.getElementById("welcomeNotification");
 
   if (notification) {
     notification.style.display = "none";
